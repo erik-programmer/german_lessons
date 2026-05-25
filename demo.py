@@ -26,6 +26,7 @@ class GermanLessonForm:
             textvariable=self.entry_text,
             disabledforeground="black",
         )
+        self.textbox.bind("<Return>", lambda _: self.button_pressed())
         self.smile_label = tk.Label(self.frame)
         self.label = tk.Label(self.frame)
         self.button = tk.Button(
